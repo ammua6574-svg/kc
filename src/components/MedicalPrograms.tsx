@@ -93,34 +93,34 @@ export const MedicalPrograms = () => {
           {whyChooseItems.map((item) => (
             <div
               key={item.title}
-              className="p-5 rounded-2xl border-l-4 border-[ff7043] bg-white hover:border-[1a4fd6] transition-colors"
+              className="p-5 rounded-2xl border-l-4 border-[#ff7043] bg-white hover:border-[1a4fd6] transition-colors"
             >
-              <div className="w-8 h-8 rounded-full bg-[ff7043] flex items-center justify-center text-white mb-3">
-                <{item.icon === 'Shield' && (
+              <div className="w-8 h-8 rounded-full bg-[#ff7043] flex items-center justify-center text-white mb-3">
+                {item.icon === 'Shield' && (
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                     <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                   </svg>
                 )}
-                <{item.icon === 'Clock' && (
+                {item.icon === 'Clock' && (
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                 )}
-                <{item.icon === 'DollarSign' && (
+                {item.icon === 'DollarSign' && (
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <line x1="12" y1="1" x2="12" y2="23"></line>
                     <line x1="18" y1="10" x2="12" y2="10"></line>
                     <line x1="12" y1="1" x2="6" y2="10"></line>
                   </svg>
                 )}
-                <{item.icon === 'MapPin' && (
+                {item.icon === 'MapPin' && (
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                     <circle cx="12" cy="10" r="3"></circle>
                   </svg>
-                )}/>
+                )}/
               </div>
               <h4 className="text-bold text-[1a4fd6] mb-1">{item.title}</h4>
               <p className="text-gray-600 text-sm">{item.desc}</p>
